@@ -1,5 +1,3 @@
-# Attribute groups tab
-
 An attribute group is composed of attributes. Attributes groups are shown on the left menu of the product edit form. 
 
 ## Group code
