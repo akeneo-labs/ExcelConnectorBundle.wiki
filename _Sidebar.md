@@ -14,6 +14,6 @@
     * [attribute types](https://github.com/akeneo/ExcelConnectorBundle/wiki/Attribute-types)
     * choices
     * [metric types](https://github.com/akeneo/ExcelConnectorBundle/wiki/Metric-types)
-    * metric units
+    * [metric units](https://github.com/akeneo/ExcelConnectorBundle/wiki/Metric-units)
 
 * Troubleshooting
