@@ -8,5 +8,5 @@
     * [attributes](https://github.com/akeneo/ExcelConnectorBundle/wiki/Attributes)
     * attribute groups
     * attribute options
-    * families (as many tabs as required) 
+    * [families](https://github.com/akeneo/ExcelConnectorBundle/wiki/Families) 
 * Troubleshooting
