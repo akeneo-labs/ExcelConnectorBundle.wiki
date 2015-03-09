@@ -11,7 +11,7 @@ For more details about the keys concept of attribute, see [attribute in the user
 ### Attribute code
 Attribute code must be only composed of letters, numbers, spaces and underscores. No other character will be accepted.
 	
-### Labels columns
+### Label columns
 These columns allows you to define localized label for your attribute. You will have to add one column per locale. Be sure there are grouped below the **Labels** section (line #4) like this:
 <table>
 <header>
