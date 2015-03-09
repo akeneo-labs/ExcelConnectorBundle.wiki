@@ -13,3 +13,6 @@ Supported catalog items are:
 - Attribute groups
 - Attribute options
 - Families
+
+**Note:**
+The file init.xslx must be opened and edited with Excel. Usage of LibreOffice/OpenOffice disables validation of input and can lead to malformed file.
