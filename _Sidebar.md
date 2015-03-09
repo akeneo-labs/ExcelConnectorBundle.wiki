@@ -1,7 +1,7 @@
 * [Home](https://github.com/akeneo/ExcelConnectorBundle/wiki)
 * [Getting started](https://github.com/akeneo/ExcelConnectorBundle/wiki/Getting-started)
 * Tabs
-    * channels
+    * [channels](https://github.com/akeneo/ExcelConnectorBundle/wiki/Channels-tab)
     * categories
     * group types
     * association types
