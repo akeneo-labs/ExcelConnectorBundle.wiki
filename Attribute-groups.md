@@ -5,7 +5,7 @@ An attribute group is composed of attributes. Attributes groups are shown on the
 ## Group code
 Specify here a code for your attribute group. Attribute group code must be only composed of letters, numbers, spaces and underscores. No other character will be accepted.
 
-**Examples:** measures, sizes and technical
+**Examples:** `measures`, `sizes` and `technical`.
 
 ## Position
 Position is an integer number used to define the order of the attribute group in the left panel of the product edit form.
