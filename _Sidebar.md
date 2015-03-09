@@ -9,4 +9,10 @@
     * [attribute groups](https://github.com/akeneo/ExcelConnectorBundle/wiki/Attribute-groups)
     * attribute options
     * [families](https://github.com/akeneo/ExcelConnectorBundle/wiki/Families) 
+* Hidden tabs for integrators
+    * Attribute types
+    * Choices
+    * Metric types
+    * Metric units
+
 * Troubleshooting
