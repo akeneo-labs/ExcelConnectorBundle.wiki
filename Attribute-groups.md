@@ -11,7 +11,7 @@ Specify here a code for your attribute group. Attribute group code must be only 
 Position is an integer number used to define the order of the attribute group in the left panel of the product edit form.
 
 ## Labels
-These columns allows you to define localized label for your attribute. You will have to add one column per locale. Be sure there are grouped below the Labels section (line #4).
+These columns allows you to define localized label for your attribute. You will have to add one column per locale. Be sure they are grouped below the Labels section (line #4).
 
 **Example:**
 <table>
