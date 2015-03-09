@@ -11,9 +11,9 @@
     * [families](https://github.com/akeneo/ExcelConnectorBundle/wiki/Families)
 
 * Hidden tabs for integrators
-    * Attribute types
-    * Choices
-    * Metric types
-    * Metric units
+    * [attribute types](https://github.com/akeneo/ExcelConnectorBundle/wiki/Attribute-types)
+    * choices
+    * metric types
+    * metric units
 
 * Troubleshooting
