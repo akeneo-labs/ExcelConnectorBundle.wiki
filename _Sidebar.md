@@ -7,7 +7,7 @@
     * [association types](https://github.com/akeneo/ExcelConnectorBundle/wiki/Association-type-tab)
     * [attributes](https://github.com/akeneo/ExcelConnectorBundle/wiki/Attributes)
     * [attribute groups](https://github.com/akeneo/ExcelConnectorBundle/wiki/Attribute-groups)
-    * attribute options
+    * [attribute options](https://github.com/akeneo/ExcelConnectorBundle/wiki/Options-tab)
     * [families](https://github.com/akeneo/ExcelConnectorBundle/wiki/Families)
 
 * Hidden tabs for integrators
