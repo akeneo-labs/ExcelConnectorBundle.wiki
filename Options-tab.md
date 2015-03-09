@@ -6,7 +6,7 @@ Specify here the attribute code for which you want to append the option.
 # Option code
 Specify here a code for your attribute option. Attribute option codes must be only composed of letters, numbers, spaces and underscores. No other character will be accepted.
 
-Examples: blue, XL, silk
+Examples: `blue`, `XL`, `silk`.
 
 # Localizable labels
 ## Labels
