@@ -13,23 +13,26 @@ Position is an integer number used to define the order of the attribute group in
 ## Labels
 These columns allows you to define localized label for your attribute. You will have to add one column per locale. Be sure there are grouped below the Labels section (line #4).
 
+**Example:**
 <table>
 <header>
-<tr><td rowspan="2">Attribute code</td>
+<tr><td rowspan="2" colspan="2">Group properties</td>
 <td colspan="3">Labels</td></tr>
 <tr>
 <td>en_US</td>
 <td>es_ES</td>
 <td>fr_FR</td>
 </tr>
-<tr><td>code<td>label-en_US</td><td>label-fr_FR</td><td>label-es_ES</td></tr>
+<tr>
+<td>Group code</td><td>Position</td><td>label-en_US</td><td>label-fr_FR</td><td>label-es_ES</td></tr>
 </header>
 <tbody>
 <tr>
-<td>color</td>
-<td>Color</td>
-<td>Couleur</td>
-<td>Color</td>
+<td>measures</td>
+<td>1</td>
+<td>Measures</td>
+<td>Mesures</td>
+<td>Medidas</td>
 </tr>
 </tbody>
 </table>
