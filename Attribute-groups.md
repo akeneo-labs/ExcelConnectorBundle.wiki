@@ -19,12 +19,12 @@ These columns allows you to define localized label for your attribute. You will 
 <tr><td rowspan="2" colspan="2">Group properties</td>
 <td colspan="3">Labels</td></tr>
 <tr>
-<td>en_US</td>
-<td>es_ES</td>
-<td>fr_FR</td>
+<td>label-en_US</td>
+<td>label-es_ES</td>
+<td>label-fr_FR</td>
 </tr>
 <tr>
-<td>Group code</td><td>Position</td><td>label-en_US</td><td>label-fr_FR</td><td>label-es_ES</td></tr>
+<td>Group code</td><td>Position</td><td>en_US</td><td>fr_FR</td><td>es_ES</td></tr>
 </header>
 <tbody>
 <tr>
