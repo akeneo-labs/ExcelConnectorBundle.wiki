@@ -5,8 +5,8 @@
     * categories
     * group types
     * association types
-    * [attributes](https://github.com/akeneo/ExcelConnectorBundle/wiki/Attributes)
-    * attribute groups
+    * [attributes](https://github.com/akeneo/CustomEntityBundle)
+    * [attribute groups](https://github.com/akeneo/ExcelConnectorBundle/wiki/Attribute-groups)
     * attribute options
     * [families](https://github.com/akeneo/ExcelConnectorBundle/wiki/Families) 
 * Troubleshooting
