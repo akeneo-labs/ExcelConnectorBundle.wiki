@@ -8,7 +8,8 @@
     * [attributes](https://github.com/akeneo/CustomEntityBundle)
     * [attribute groups](https://github.com/akeneo/ExcelConnectorBundle/wiki/Attribute-groups)
     * attribute options
-    * [families](https://github.com/akeneo/ExcelConnectorBundle/wiki/Families) 
+    * [families](https://github.com/akeneo/ExcelConnectorBundle/wiki/Families)
+
 * Hidden tabs for integrators
     * Attribute types
     * Choices
