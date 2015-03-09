@@ -1,1 +1,35 @@
 # Attribute groups tab
+
+An attribute group is composed of attributes. Attributes groups are shown on the left menu of the product edit form. 
+
+## Group code
+Specify here a code for your attribute group. Attribute group code must be only composed of letters, numbers, spaces and underscores. No other character will be accepted.
+
+**Examples:** measures, sizes and technical
+
+## Position
+Position is an integer number used to define the order of the attribute group in the left panel of the product edit form.
+
+## Labels
+These columns allows you to define localized label for your attribute. You will have to add one column per locale. Be sure there are grouped below the Labels section (line #4).
+
+<table>
+<header>
+<tr><td rowspan="2">Attribute code</td>
+<td colspan="3">Labels</td></tr>
+<tr>
+<td>en_US</td>
+<td>es_ES</td>
+<td>fr_FR</td>
+</tr>
+<tr><td>code<td>label-en_US</td><td>label-fr_FR</td><td>label-es_ES</td></tr>
+</header>
+<tbody>
+<tr>
+<td>color</td>
+<td>Color</td>
+<td>Couleur</td>
+<td>Color</td>
+</tr>
+</tbody>
+</table>
