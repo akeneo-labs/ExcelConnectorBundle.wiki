@@ -3,7 +3,7 @@
 * Tabs
     * [channels](https://github.com/akeneo/ExcelConnectorBundle/wiki/Channels-tab)
     * [categories](https://github.com/akeneo/ExcelConnectorBundle/wiki/Categories-tab)
-    * group types
+    * [group types](https://github.com/akeneo/ExcelConnectorBundle/wiki/Group-types)
     * association types
     * [attributes](https://github.com/akeneo/ExcelConnectorBundle/wiki/Attributes)
     * [attribute groups](https://github.com/akeneo/ExcelConnectorBundle/wiki/Attribute-groups)
