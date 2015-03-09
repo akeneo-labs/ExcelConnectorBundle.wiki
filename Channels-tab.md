@@ -1,5 +1,3 @@
-# Channels tab
-
 In this tab you can define all the channels you are using. For more details about the key concept of channels, see [channels in the user guide](http://www.akeneo.com/doc/user-guide/key-concepts/channels/).
 
 ## Channel code	
