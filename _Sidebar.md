@@ -13,7 +13,7 @@
 * Hidden tabs for integrators
     * [attribute types](https://github.com/akeneo/ExcelConnectorBundle/wiki/Attribute-types)
     * choices
-    * metric types
+    * [metric types](https://github.com/akeneo/ExcelConnectorBundle/wiki/Metric-types)
     * metric units
 
 * Troubleshooting
