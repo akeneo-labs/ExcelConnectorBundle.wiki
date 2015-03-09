@@ -9,7 +9,7 @@ Specify here a code for your attribute option. Attribute option codes must be on
 Examples: `blue`, `XL`, `silk`.
 
 ## Localizable labels
-### Labels
+
 These columns allows you to define localized label for your attribute. You will have to add one column per locale. Be sure they are grouped below the Labels section (line #1). 
 
 The 3rd line is hidden, you will have to show it if you want to add other locales. The following example assume you are showing this line. 
